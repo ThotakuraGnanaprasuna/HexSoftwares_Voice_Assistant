@@ -31,3 +31,7 @@ with sr.Microphone() as source:
 
     except:
         print("Sorry! I could not understand your voice.")
+        engine.say("Sorry! I could not understand your voice.")
+        engine.runAndWait()
+        
+        
